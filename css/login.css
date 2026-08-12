@@ -1,0 +1,46 @@
+body{
+    background-color: #853953;
+}
+
+.login-container .form-control {
+    height: 38px;                  
+    padding: 6px 12px;             
+    font-size: 14px;               
+    border: 1px solid #ced4da;     
+    border-radius: 4px;  
+    
+        background-color: #fff;
+
+}
+
+.navbar{
+    background-color: #C8B6A6;
+}
+
+.btn {
+
+    background-color: #853953;
+border-color: #C8B6A6;
+}
+.btn:hover {
+    opacity: 0.8;
+    background-color: #853953;
+    border-color: #C8B6A6;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #C8B6A6;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.link {
+    color: #853953;
+}
+.link:hover {
+    color: #853953;
+    text-decoration: underline;
+}

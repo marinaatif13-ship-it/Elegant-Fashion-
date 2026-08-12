@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fashion Store</title>
+
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+        <a class="navbar-brand" href="#">
+            <img
+                src="./images/download - 2026-08-11T200818.589.jfif"
+                alt="Fashion Store Logo"
+                height="80"
+            >
+        </a>
+
+        <div class="ml-auto">
+
+            <button
+                class="btn btn-outline-primary"
+                onclick="redirectTo('login.html')"
+            >
+                Login
+            </button>
+
+            <button
+                class="btn btn-outline-success"
+                onclick="redirectTo('register.html')"
+            >
+                Register
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <div class="container mt-4">
+
+        <div class="row">
+
+            <div class="col-md-3">
+
+                <select
+                    id="searchType"
+                    class="form-select    custom-select" >
+
+                    <option class="option" value="name" bg-withe>
+                        Search by Product Name
+                    </option>
+
+                    <option    class="option" value="category">
+                        Search by Category
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="col-md-7">
+
+                <input
+                    type="text"
+                    id="searchBox"
+                    class="form-control"
+                    placeholder="Search..."
+                    onkeyup="searchProducts()"
+                >
+
+            </div>
+
+
+            <div class="col-md-2">
+
+                <button
+                    class="search-btn btn btn-block bg-dark text-light"
+                    onclick="searchProducts()"
+                >
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div
+        class="container mt-5"
+        id="products-container"
+    >
+
+        <div
+            class="row"
+            id="products-row"
+        >
+
+
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/download - 2026-08-11T202307.449.jfif"
+                        class="card-img-top"
+                        alt="Women Outfit inspiration"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Women Outfit Inspiration
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $400
+                        </p>
+
+                        <p class="card-text">
+                            Category: Classic women outfit
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(1)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(1)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/download - 2026-08-11T201543.201.jfif"
+                        class="card-img-top"
+                        alt="Classic Black and white Outfit"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Classic Black and White Outfit
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $450
+                        </p>
+
+                        <p class="card-text">
+                            Category: classic women outfit
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(2)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(2)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/Elegant Burgundy & Black Outfit Inspiration _ Chic Evening Style.jfif"
+                        class="card-img-top"
+                        alt="Burgundy & Black Outfit Inspiration"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Burgundy & Black Outfit Inspiration
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $500
+                        </p>
+
+                        <p class="card-text">
+                            Category: Evening Outfit
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(3)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(3)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/Minimal Office Outfit Ideas 🤍 _  Workwear Inspiration.jfif"
+                        class="card-img-top"
+                        alt="Minimal Office Outfit"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Minimal Office Outfit 
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $350
+                        </p>
+
+                        <p class="card-text">
+                            Category: Formal Outfit
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(4)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(4)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/Travel Outfit Ideas - Make Every Trip More Fashionable.jfif"
+                        class="card-img-top"
+                        alt="Travel Outfit"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Travel Outfit
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $580
+                        </p>
+
+                        <p class="card-text">
+                            Category: Travel Outfit
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(5)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(5)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/Bold Red Pants Outfit _ Power Dressing for Confident Women.jfif"
+                        class="card-img-top"
+                        alt="Power Dressing for Confident Women"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Power Dressing for Confident Women
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $300
+                        </p>
+
+                        <p class="card-text">
+                            Category: Power Dressing
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(6)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(6)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 7 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/download - 2026-08-11T205826.087.jfif"
+                        class="card-img-top"
+                        alt="Offwhite & Black set"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Offwhite & Black set
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $400
+                        </p>
+
+                        <p class="card-text">
+                            Category: Set
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(7)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(7)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 8 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/download - 2026-08-11T205521.611.jfif"
+                        class="card-img-top"
+                        alt="Set Blue and offwhite outfit"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Set Blue and offwhite outfit
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $500
+                        </p>
+
+                        <p class="card-text">
+                            Category: Set
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(8)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(8)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 9 -->
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card">
+
+                    <img
+                        src="images/Light Blue Dress Shirt & Beige Chinos.jfif"
+                        class="card-img-top"
+                        alt="Light Blue  Shirt & Beige Chinos"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Light Blue  Shirt & Beige Chinos
+                        </h5>
+
+                        <p class="card-text">
+                            Price: $300
+                        </p>
+
+                        <p class="card-text">
+                            Category: Formal Wear
+                        </p>
+
+                        <div class="action-container">
+
+                            <i
+                                class="fas fa-heart"
+                                onclick="toggleFavorite(9)"
+                            ></i>
+
+                            <button
+                                class="btn btn-primary"
+                                onclick="toggleCart(9)"
+                            >
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
